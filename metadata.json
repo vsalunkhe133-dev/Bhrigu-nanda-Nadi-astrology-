@@ -1,0 +1,6 @@
+{
+  "name": "दिव्य शिव कुंडली",
+  "description": "दिव्य शिव कुंडली - Astrology App in Marathi providing accurate future predictions, identifying karmic debts, and suggesting remedies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
